@@ -5,7 +5,7 @@
 export const PRIVACY_POLICY_MD = `# Privacy Policy
 
 **Effective Date:** 25 August 2026
-**Last Updated:** 29 October 2026
+**Last Updated:** 23 December 2026
 
 Keefie ("we," "us," or "our") is operated by Withera Labs Private Limited, a company incorporated in India.
 
@@ -196,7 +196,16 @@ We will not access your contacts or calendar merely because such functionality m
 
 ## 9. Audio and Microphone
 
-Keefie does not currently collect or process microphone recordings or voice audio as part of its Services.
+Voice in the Wingman overlay is optional. It lets you tell Keefie what you want to say instead of typing it. Keefie explains this and asks for the microphone permission before voice is used, and everything else in Keefie works without it.
+
+- Keefie listens only while the microphone is open in the reply panel. It stops when you finish or cancel, when the time limit is reached, or when the panel closes.
+- While you speak, the audio is sent over an encrypted connection to be turned into text. It goes to one or more of the speech providers listed in section 15, either directly or through our servers.
+- We do not save the audio recording. The text of what you said is used to write your reply and is handled like the rest of that chat, as described in section 8.
+- We do not use your voice to identify you.
+
+If we offer the option to save voice recordings in the future, it will be off unless you choose to turn it on.
+
+You can turn the microphone permission off at any time in your phone's settings.
 
 ## 10. Usage, Device, and Technical Information
 
@@ -209,6 +218,7 @@ This may include:
 - App version
 - IP address
 - Device or installation identifiers
+- Where you installed Keefie from, such as the link or campaign that brought you to Google Play
 - Session information
 - Feature usage
 - Screen and interaction events
@@ -306,6 +316,8 @@ Our current providers include:
 **CoreWeave.** OpenRouter sends our requests to CoreWeave, which hosts the DeepSeek V4 Flash model in the United States. Your information is not sent to DeepSeek the company.
 
 **OpenAI.** A small OpenAI model, reached through OpenRouter, may check messages that could involve someone's safety.
+
+**Speech providers.** When you use voice, Google (Gemini), Soniox, and AssemblyAI may process the audio to turn it into text.
 
 **PostHog.** We use PostHog for product analytics and understanding application usage.
 
