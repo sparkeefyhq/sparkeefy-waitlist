@@ -200,10 +200,10 @@ Voice in the Wingman overlay is optional. It lets you tell Keefie what you want 
 
 - Keefie listens only while the microphone is open in the reply panel. It stops when you finish or cancel, when the time limit is reached, or when the panel closes.
 - While you speak, the audio is sent over an encrypted connection to be turned into text. It goes to one or more of the speech providers listed in section 15, either directly or through our servers.
-- We do not save the audio recording. The text of what you said is used to write your reply and is handled like the rest of that chat, as described in section 8.
+- We do not keep the audio recording unless you have chosen to save your voice notes. That choice is off by default. The text of what you said is used to write your reply and is handled like the rest of that chat, as described in section 8.
 - We do not use your voice to identify you.
 
-If we offer the option to save voice recordings in the future, it will be off unless you choose to turn it on.
+If you have saved voice notes and want them deleted, contact us using the details in this policy.
 
 You can turn the microphone permission off at any time in your phone's settings.
 
