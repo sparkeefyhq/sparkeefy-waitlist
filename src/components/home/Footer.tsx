@@ -1,5 +1,6 @@
 "use client";
 
+import { PLAY_STORE_URL } from "@/lib/links";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -182,18 +183,9 @@ const Footer = () => {
             {/* App Store Buttons */}
             <div className="flex flex-wrap gap-3 mt-2 max-md:justify-center max-md:hidden">
               <Link
-                href="#"
-                className="hover:scale-105 transition-all duration-300"
-              >
-                <Image
-                  src="https://res.cloudinary.com/djqi5un1w/image/upload/v1774115451/app-store_czci7o.png"
-                  alt="Download on the App Store"
-                  width={145}
-                  height={45}
-                />
-              </Link>
-              <Link
-                href="#"
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="hover:scale-105 transition-all duration-300"
               >
                 <Image
@@ -222,7 +214,7 @@ const Footer = () => {
                 Features
               </Link>
               <Link href="/#who-is-sparkeefy-for" className="hover:text-pink-300 text-gray-200">
-                Who is Sparkeefy for
+                Who is Keefie for
               </Link>
               <Link href="/#faq" className="hover:text-pink-300 text-gray-200">
                 FAQs
@@ -241,6 +233,12 @@ const Footer = () => {
               >
                 About
               </Link>
+              <a
+                href="mailto:support@sparkeefy.com"
+                className="font-semibold md:font-bold hover:text-pink-300 text-white"
+              >
+                Contact
+              </a>
             </div>
             <div className="flex flex-col gap-4 lg:ms-8">
               <Link
@@ -249,6 +247,7 @@ const Footer = () => {
               >
                 Join Waitlist
               </Link>
+              <p className="text-sm text-gray-200">Keefie, by Withera Labs Private Limited</p>
             </div>
           </motion.div>
 
@@ -279,18 +278,9 @@ const Footer = () => {
             {/* App Store Buttons */}
             <div className="flex flex-wrap gap-3 mt-2 max-md:justify-center">
               <Link
-                href="#"
-                className="hover:scale-105 transition-all duration-300"
-              >
-                <Image
-                  src="https://res.cloudinary.com/djqi5un1w/image/upload/v1774115451/app-store_czci7o.png"
-                  alt="Download on the App Store"
-                  width={145}
-                  height={45}
-                />
-              </Link>
-              <Link
-                href="#"
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="hover:scale-105 transition-all duration-300"
               >
                 <Image

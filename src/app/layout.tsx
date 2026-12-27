@@ -62,19 +62,19 @@ const retroVintage = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.sparkeefy.com"),
-  title: "Sparkeefy",
-  description: "Caring for your loved ones",
+  title: "Keefie, by Withera Labs",
+  description: "Keefie helps you write your next message, in your own words, inside the chat apps you already use.",
   openGraph: {
-    title: "Sparkeefy",
-    description: "Caring for your loved ones",
+    title: "Keefie, by Withera Labs",
+    description: "Keefie helps you write your next message, in your own words, inside the chat apps you already use.",
     url: "https://www.sparkeefy.com",
-    siteName: "Sparkeefy",
+    siteName: "Keefie",
     images: [
       {
         url: "/logo-heart.png",
         width: 1080,
         height: 1080,
-        alt: "Sparkeefy - Caring for your loved ones",
+        alt: "Keefie",
       },
     ],
     locale: "en_US",
@@ -82,8 +82,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Sparkeefy",
-    description: "Caring for your loved ones",
+    title: "Keefie, by Withera Labs",
+    description: "Keefie helps you write your next message, in your own words, inside the chat apps you already use.",
     images: ["/logo-heart.png"],
   },
   icons: {

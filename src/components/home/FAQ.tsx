@@ -1,16 +1,17 @@
 "use client";
 
+import { PLAY_STORE_URL } from "@/lib/links";
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const faqs = [
   {
-    question: "Is Sparkeefy only for romantic relationships?",
+    question: "Is Keefie only for romantic relationships?",
     answer: (
       <>
-        <strong>No.</strong> Sparkeefy works for anyone you care about-partners, friends, and
+        <strong>No.</strong> Keefie works for anyone you care about-partners, friends, and
         family.
-        <br /> <strong>Anywhere remembering and showing up matters, Sparkeefy fits.</strong>
+        <br /> <strong>Anywhere remembering and showing up matters, Keefie fits.</strong>
       </>
     ),
   },
@@ -18,29 +19,28 @@ const faqs = [
     question: "Is my data safe?",
     answer: (
       <>
-        Yes. Your data is <strong>private by default</strong> and <strong>never shared</strong>.
-        <br /> Sparkeefy is built to support your relationships-not monitor or
-        monetize them.
+        <strong>We never sell your data.</strong> Companies that run our AI, hosting and sign-in process it for us.
+        <br /> Our <a href="/privacy-policy" className="underline">privacy policy</a> says what we collect, who
+        processes it, and how to delete it.
       </>
     ),
   },
   {
-    question: "How does Sparkeefy actually work?",
+    question: "How does Keefie work?",
     answer: (
       <>
-        Sparkeefy helps you <strong>keep track of important moments and preferences</strong>-so
-        you don&apos;t have to rely on memory alone. When helpful, it offers
-        gentle suggestions for replies or plans. <strong>You&apos;re always in control.</strong>
+        Tap Keefie inside your chat app and it suggests a reply that <strong>sounds like you</strong>. You can edit it,
+        and <strong>only you press send</strong>. Keefie also remembers what you tell it about your people, and suggests
+        gifts and date ideas.
       </>
     ),
   },
   {
-    question: "How does early access work?",
+    question: "Where can I get Keefie?",
     answer: (
       <>
-        <strong>Join the waitlist</strong> to get early access as we roll out features in stages.
-        <br /> Early users get <strong>priority access, special perks, and a chance to
-        help shape Sparkeefy.</strong>
+        Keefie is on <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="underline">Google Play</a> for
+        Android. Keefie was earlier called Sparkeefy, and is made by Withera Labs Private Limited.
       </>
     ),
   },
