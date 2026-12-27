@@ -1,5 +1,6 @@
 "use client";
 
+import { PLAY_STORE_URL } from "@/lib/links";
 import React, { useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
@@ -86,9 +87,8 @@ const Hero = () => {
             </span>
             <br />
             <span className="block mt-2 md:mt-0">
-              Sparkeefy helps you remember the little things,
-              <br className="hidden md:block" /> find the right words, and act
-              at the right time, without overthinking.
+              Keefie helps you write your next message, in your own words,
+              <br className="hidden md:block" /> inside the chat apps you already use.
             </span>
           </motion.p>
 
@@ -120,12 +120,12 @@ const Hero = () => {
                 }}
               />
               {/* Button */}
-              <Link href="/join" className="relative z-20 w-full">
+              <Link href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="relative z-20 w-full">
                 <Button
                   size="lg"
                   className="relative z-20 rounded-full px-6 md:min-w-48 w-full py-5 md:py-6 text-sm md:text-base font-medium bg-[linear-gradient(90deg,_rgba(60,_11,_36,_0.90)_0%,_rgba(0,_0,_0,_0.90)_100%)] backdrop-filter backdrop-blur-[19.299999237060547px] text-white transition-all duration-300 border-0"
                 >
-                  Get Early Access
+                  Get Keefie on Google Play
                 </Button>
               </Link>
             </div>

@@ -236,7 +236,7 @@ const WhoIsSparkeefyFor = () => {
       <div className="mt-14 md:mt-20">
         <div className="text-center mb-7">
           <h2 className="text-[1.75rem] md:text-[2.5rem] font-semibold md:font-bold text-white mb-1.5">
-            Who is Sparkeefy for?
+            Who is Keefie for?
           </h2>
           <p className="text-white/70 text-lg md:text-2xl font-medium">
             For the <span className="font-semibold">people</span> you care about

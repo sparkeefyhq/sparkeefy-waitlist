@@ -1,5 +1,6 @@
 "use client";
 
+import { PLAY_STORE_URL } from "@/lib/links";
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -64,7 +65,7 @@ const CTA = () => {
 
           {/* Button - below text on mobile, right on desktop */}
           <div className="relative z-10 flex-shrink-0 order-2 w-full md:w-auto">
-            <Link href="/join" className="block w-full md:w-auto">
+            <Link href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="block w-full md:w-auto">
               <motion.span
                 initial="initial"
                 whileHover="hover"
@@ -76,7 +77,7 @@ const CTA = () => {
                 }}
                 className="w-full md:w-auto bg-white text-black text-lg font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition-colors flex items-center justify-center gap-2"
               >
-                Get Early Access
+                Get Keefie on Google Play
                 <motion.svg
                   width="20"
                   height="20"
